@@ -106,6 +106,8 @@ Author: Claude · Maintainer: "the Phoeron" Colin J.E. Lupton <thephoeron@proton
 
 - Git repository created 2026-12-01 (at Colin's request): the library was copied to `~/quicklisp/local-projects/cl-assay/` in the workspace, replacing the step 1 symlink, and that copy is now the working copy. Added `.gitignore` (`*.fasl`, `*~`); `git init -b main`; initial commit authored by Claude, crediting Colin as orchestrator. No remote. After clearing the fasl cache, Quicklisp loads the system from the new location and 770 checks in 49 tests pass. The workspace is temporary, so the repository lasts only as long as this session's container; the Project docs remain the durable copy.
 
+- Version 0.1.0 2026-12-01 (Colin: "bump the library to v0.1"): `:version` in `cl-assay.asd` changed from "0.0.1" to "0.1.0", the three-part form cl-feature-matrix uses. Tests after the change, with a cleared fasl cache: 770 checks in 49 tests passed.
+
 ## Source files
 
 Kept as project docs, since the workspace is temporary:

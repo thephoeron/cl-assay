@@ -2,7 +2,7 @@
 
 (asdf:defsystem "cl-assay"
   :description "Assay Common Lisp extensions (macros, compiler macros, setf places, printers, load forms) against the touchstones of their contracts."
-  :version "0.0.1"
+  :version "0.1.0"
   :author "Claude (Opus 5.5, Anthropic)"
   :maintainer "\"the Phoeron\" Colin J.E. Lupton <thephoeron@protonmail.com>"
   :license "MIT"
