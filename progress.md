@@ -104,6 +104,8 @@ Author: Claude · Maintainer: "the Phoeron" Colin J.E. Lupton <thephoeron@proton
   - FSet's `#{ }` printing is listed under what dogfooding found, not under implementation behaviour, since FSet is a library, not an implementation.
   - The `.asd` version is still 0.0.1; not changed in this step.
 
+- Git repository created 2026-12-01 (at Colin's request): the library was copied to `~/quicklisp/local-projects/cl-assay/` in the workspace, replacing the step 1 symlink, and that copy is now the working copy. Added `.gitignore` (`*.fasl`, `*~`); `git init -b main`; initial commit authored by Claude, crediting Colin as orchestrator. No remote. After clearing the fasl cache, Quicklisp loads the system from the new location and 770 checks in 49 tests pass. The workspace is temporary, so the repository lasts only as long as this session's container; the Project docs remain the durable copy.
+
 ## Source files
 
 Kept as project docs, since the workspace is temporary:
